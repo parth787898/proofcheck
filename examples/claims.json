@@ -1,0 +1,8 @@
+{
+  "claims": [
+    {"path": "README.md", "type": "exists"},
+    {"path": "README.md", "type": "contains", "expected": "Verify claims about files honestly"},
+    {"path": "LICENSE", "type": "exists"},
+    {"path": "pyproject.toml", "type": "contains", "expected": "proofcheck"}
+  ]
+}
